@@ -8,7 +8,7 @@
 
 Legion Extension for SFTP file operations. Designed for healthcare file exchange (HL7, EDI, FHIR bundles). Provides runners for uploading, downloading, and managing files on SFTP servers via Net::SFTP.
 
-**Version**: 0.1.0
+**Version**: 0.1.2
 **GitHub**: https://github.com/LegionIO/lex-sftp
 **License**: MIT
 
@@ -56,7 +56,7 @@ Legion::Extensions::Sftp
 
 ## Development
 
-46 specs total.
+64 specs total.
 
 ```bash
 bundle install
